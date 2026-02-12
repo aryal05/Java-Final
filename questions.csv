@@ -1,0 +1,78 @@
+difficulty,question,option_a,option_b,option_c,option_d,correct_answer
+Beginner,Which planet is known as the Red Planet?,Earth,Mars,Venus,Jupiter,B
+Beginner,How many days are there in a week?,5,6,7,8,C
+Beginner,What color do you get by mixing red and blue?,Green,Purple,Orange,Yellow,B
+Beginner,Which animal is known as the King of the Jungle?,Tiger,Elephant,Lion,Bear,C
+Beginner,What is the freezing point of water?,100°C,50°C,0°C,-10°C,C
+Beginner,Which shape has 3 sides?,Square,Rectangle,Triangle,Circle,C
+Beginner,What do bees produce?,Milk,Honey,Water,Juice,B
+Beginner,Which number comes after 19?,18,20,21,22,B
+Beginner,Which sense organ is used to see?,Ear,Nose,Eye,Tongue,C
+Beginner,Which day comes after Friday?,Sunday,Monday,Saturday,Thursday,C
+Beginner,What is the opposite of hot?,Warm,Cold,Dry,Soft,B
+Beginner,How many legs does a spider have?,6,8,10,12,B
+Beginner,Which fruit is yellow and curved?,Apple,Banana,Mango,Orange,B
+Beginner,What do we breathe in to stay alive?,Carbon dioxide,Oxygen,Nitrogen,Hydrogen,B
+Beginner,Which animal barks?,Cat,Cow,Dog,Sheep,C
+Beginner,Which is the largest ocean?,Atlantic,Indian,Arctic,Pacific,D
+Beginner,How many wheels does a bicycle have?,1,2,3,4,B
+Beginner,What color is the sky on a clear day?,Green,Blue,Red,Yellow,B
+Beginner,Which month has 28 or 29 days?,January,February,March,April,B
+Beginner,What is 2 + 3?,4,5,6,7,B
+Beginner,Which device is used to call people?,TV,Radio,Mobile phone,Fan,C
+Beginner,What is the color of grass?,Blue,Yellow,Green,Brown,C
+Beginner,Which animal gives us milk?,Dog,Cow,Horse,Goat,B
+Beginner,Which direction does the sun rise from?,North,South,East,West,C
+Beginner,What is the first letter of the English alphabet?,B,C,A,D,C
+
+Intermediate,Which gas is most abundant in Earth’s atmosphere?,Oxygen,Nitrogen,Carbon dioxide,Hydrogen,B
+Intermediate,What is the square root of 144?,10,11,12,14,C
+Intermediate,Who invented the telephone?,Thomas Edison,Alexander Graham Bell,Nikola Tesla,Einstein,B
+Intermediate,Which continent is the Sahara Desert in?,Asia,Africa,Australia,Europe,B
+Intermediate,What does CPU stand for?,Central Processing Unit,Computer Power Unit,Central Program Utility,Control Processing Unit,A
+Intermediate,Which planet has the most moons?,Earth,Mars,Jupiter,Venus,C
+Intermediate,What is the chemical symbol for gold?,Go,Gd,Au,Ag,C
+Intermediate,Which data structure works on FIFO?,Stack,Queue,Tree,Graph,B
+Intermediate,Which language is mainly used for web styling?,HTML,Python,CSS,Java,C
+Intermediate,What is the boiling point of water?,90°C,95°C,100°C,110°C,C
+Intermediate,How many bits are in a byte?,4,6,8,16,C
+Intermediate,Who wrote Romeo and Juliet?,Dickens,Shakespeare,Austen,Twain,B
+Intermediate,Which is the smallest prime number?,0,1,2,3,C
+Intermediate,What does HTTP stand for?,Hyper Text Transfer Protocol,High Text Transfer Process,Hyperlink Transfer Program,Host Text Transfer Protocol,A
+Intermediate,Which organ purifies blood in humans?,Heart,Lungs,Liver,Kidney,D
+Intermediate,Which country is famous for pyramids?,India,Peru,Egypt,Mexico,C
+Intermediate,What is 15 × 4?,45,50,55,60,D
+Intermediate,Which programming language is known for AI?,C,Python,PHP,HTML,B
+Intermediate,What is the capital of Japan?,Seoul,Beijing,Tokyo,Bangkok,C
+Intermediate,Which part of the plant makes food?,Root,Stem,Leaf,Flower,C
+Intermediate,What is RAM used for?,Permanent storage,Temporary storage,Backup,Security,B
+Intermediate,Which symbol is used for comments in Python?,//,<!-- -->,#,/* */,C
+Intermediate,Which number system is used by computers?,Decimal,Octal,Binary,Hexadecimal,C
+Intermediate,Who discovered gravity?,Einstein,Newton,Galileo,Tesla,B
+Intermediate,Which ocean is between Africa and Australia?,Atlantic,Pacific,Indian,Arctic,C
+
+Expert,Time complexity of binary search is,O(n),O(log n),O(n²),O(1),B
+Expert,Which sorting algorithm is stable?,Quick Sort,Heap Sort,Merge Sort,Selection Sort,C
+Expert,What does ACID stand for in databases?,Atomicity Consistency Isolation Durability,Accuracy Control Integrity Data,Access Control Isolation Data,Atomic Consistent Indexed Durable,A
+Expert,Which protocol is used for secure web browsing?,HTTP,FTP,HTTPS,SMTP,C
+Expert,What is Big-O notation used for?,Memory allocation,Code syntax,Algorithm efficiency,Debugging,C
+Expert,Which ML algorithm is supervised?,K-Means,DBSCAN,Linear Regression,PCA,C
+Expert,What is the output of 3 ** 2 in Python?,6,9,8,3,B
+Expert,Which data structure uses LIFO?,Queue,Array,Stack,Linked List,C
+Expert,Which normal form removes transitive dependency?,1NF,2NF,3NF,BCNF,C
+Expert,What is overfitting in ML?,Model learns noise,Model is too simple,Low accuracy,Missing data,A
+Expert,Which OS scheduling algorithm is preemptive?,FCFS,SJF,Round Robin,Priority non-preemptive,C
+Expert,Which layer of OSI handles encryption?,Physical,Transport,Session,Presentation,D
+Expert,What is the default port for HTTP?,21,25,80,443,C
+Expert,Which Python library is used for numerical computing?,Pandas,NumPy,Matplotlib,Seaborn,B
+Expert,Which traversal is DFS?,Level order,Inorder,Breadth-first,Queue-based,B
+Expert,What is a deadlock?,High CPU usage,Infinite loop,Circular wait,Memory leak,C
+Expert,Which algorithm is used in PageRank?,BFS,DFS,Random Walk,Dijkstra,C
+Expert,Which command creates a virtual environment in Python?,pip install venv,python -m venv env,virtualenv start,env create,B
+Expert,Which cloud model offers virtual machines?,SaaS,PaaS,IaaS,FaaS,C
+Expert,Which SQL clause filters groups?,WHERE,GROUP BY,HAVING,ORDER BY,C
+Expert,Which loss function is used in logistic regression?,MSE,Cross-entropy,Hinge,MAE,B
+Expert,What is the derivative of sin(x)?,cos(x),-cos(x),tan(x),-sin(x),A
+Expert,Which hashing technique reduces collisions?,Linear search,Chaining,Bubble sort,Traversal,B
+Expert,What is REST mainly based on?,TCP,SOAP,HTTP,FTP,C
+Expert,Which AI technique mimics human neurons?,Decision Tree,Naive Bayes,Neural Networks,KNN,C

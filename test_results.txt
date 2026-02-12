@@ -1,0 +1,185 @@
+﻿
+Thanks for using JUnit! Support its development at https://junit.org/sponsoring
+
+[36m.[0m
+[36m+--[0m [36mJUnit Jupiter[0m [32m[OK][0m
+[36m| +--[0m [36mBeginnerCompetitor Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with all same scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for null scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains name and country[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with perfect scores[0m [32m[OK][0m
+[36m| | +--[0m [34mBeginnerCompetitor is instance of Competitor[0m [32m[OK][0m
+[36m| | +--[0m [34mFour-argument constructor sets level to Beginner with scores[0m [32m[OK][0m
+[36m| | +--[0m [34mThree-argument constructor sets level to Beginner[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains competitor number[0m [32m[OK][0m
+[36m| | +--[0m [34mgetShortDetails from parent class works[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains 'Beginner' level[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore calculates simple average[0m [32m[OK][0m
+[36m| | '--[0m [34mgetOverallScore returns 0 for empty scores[0m [32m[OK][0m
+[36m| +--[0m [36mAdvancedCompetitor Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with all same scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for null scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with perfect scores[0m [32m[OK][0m
+[36m| | +--[0m [34mAdvancedCompetitor is instance of Competitor[0m [32m[OK][0m
+[36m| | +--[0m [34mFour-argument constructor sets level to Expert with scores[0m [32m[OK][0m
+[36m| | +--[0m [34mThree-argument constructor sets level to Expert[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with zeros and one high score[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains correct overall score[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for fewer than 3 scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with exactly 3 scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore calculates average of top 3 scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains 'Expert' level[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with unsorted scores picks top 3[0m [32m[OK][0m
+[36m| | '--[0m [34mgetFullDetails contains competitor info[0m [32m[OK][0m
+[36m| +--[0m [36mManager Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCurrentQuestion returns null when all questions answered[0m [32m[OK][0m
+[36m| | +--[0m [34misStartOfNewRound returns true after 5 questions[0m [32m[OK][0m
+[36m| | +--[0m [34mresetQuiz resets score and question index[0m [32m[OK][0m
+[36m| | +--[0m [34mgetTotalQuestions returns 0 when no questions loaded[0m [32m[OK][0m
+[36m| | +--[0m [34mConstructor initializes round scores to zero[0m [32m[OK][0m
+[36m| | +--[0m [34mresetQuiz resets all round scores to zero[0m [32m[OK][0m
+[36m| | +--[0m [34mnextQuestion advances the question index[0m [32m[OK][0m
+[36m| | +--[0m [34mgetRoundScore returns 0 for valid index with no answers[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCurrentQuestion returns first question initially[0m [32m[OK][0m
+[36m| | +--[0m [34mhasMoreQuestions returns false when all done[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer updates round scores correctly[0m [32m[OK][0m
+[36m| | +--[0m [34mgetQuestionInRound resets to 1 at start of new round[0m [32m[OK][0m
+[36m| | +--[0m [34misStartOfNewRound returns false at start[0m [32m[OK][0m
+[36m| | +--[0m [34mlimitQuestions does nothing when list is smaller than limit[0m [32m[OK][0m
+[36m| | +--[0m [34mlimitQuestions trims the question list[0m [32m[OK][0m
+[36m| | +--[0m [34mgetRoundScore returns 0 for out-of-range index[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScorePercentage returns 100 for all correct[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScorePercentage calculates correctly[0m [32m[OK][0m
+[36m| | +--[0m [34msetPlayerInfo sets all player fields[0m [32m[OK][0m
+[36m| | +--[0m [34msetPlayerName updates player name[0m [32m[OK][0m
+[36m| | +--[0m [34mgetQuestionsPerRound returns 5[0m [32m[OK][0m
+[36m| | +--[0m [34mhasMoreQuestions returns true when questions remain[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore calculates average of round scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetGroupScore is alias for getRoundScore[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCurrentRound advances after 5 questions[0m [32m[OK][0m
+[36m| | +--[0m [34mgetTotalQuestions returns correct count[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer increments score for correct answer[0m [32m[OK][0m
+[36m| | +--[0m [34mgetGroupScores is alias for getRoundScores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScorePercentage returns 0 when no questions[0m [32m[OK][0m
+[36m| | +--[0m [34mfindCompetitor returns null when no competitors loaded[0m [32m[OK][0m
+[36m| | +--[0m [34mgetQuestionInRound returns position within round[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer does not increment score for wrong answer[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 when no answers given[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCurrentRound returns 1 initially[0m [32m[OK][0m
+[36m| | +--[0m [34mConstructor initializes with zero score and index[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCurrentGroup is alias for getCurrentRound[0m [32m[OK][0m
+[36m| | '--[0m [34mgetCompetitorList returns a CompetitorList[0m [32m[OK][0m
+[36m| +--[0m [36mCompetitorList Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mfindCompetitor returns null for non-existent ID[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScoreFrequency counts individual scores correctly[0m [32m[OK][0m
+[36m| | +--[0m [34mgetTopCompetitor with single competitor returns that competitor[0m [32m[OK][0m
+[36m| | +--[0m [34mgenerateReport contains statistics section[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCompetitorCount returns 0 for empty list[0m [32m[OK][0m
+[36m| | +--[0m [34mfindCompetitor returns correct competitor by ID[0m [32m[OK][0m
+[36m| | +--[0m [34maddCompetitor adds multiple competitors[0m [32m[OK][0m
+[36m| | +--[0m [34mgetAllCompetitors returns all added competitors[0m [32m[OK][0m
+[36m| | +--[0m [34mgenerateReport contains score frequency section[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCompetitorCount returns correct count[0m [32m[OK][0m
+[36m| | +--[0m [34mgetTopCompetitor on empty list returns null[0m [32m[OK][0m
+[36m| | +--[0m [34maddCompetitor increases count[0m [32m[OK][0m
+[36m| | +--[0m [34mfindCompetitor on empty list returns null[0m [32m[OK][0m
+[36m| | +--[0m [34mgenerateReport contains header[0m [32m[OK][0m
+[36m| | +--[0m [34mgetTopCompetitor returns competitor with highest overall score[0m [32m[OK][0m
+[36m| | +--[0m [34mgenerateReport contains top performer section[0m [32m[OK][0m
+[36m| | +--[0m [34mgenerateReport contains competitor data[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScoreFrequency returns empty map for empty list[0m [32m[OK][0m
+[36m| | +--[0m [34mgetScoreFrequency accumulates across competitors[0m [32m[OK][0m
+[36m| | '--[0m [34mConstructor creates empty competitor list[0m [32m[OK][0m
+[36m| +--[0m [36mIntermediateCompetitor Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with all same scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for null scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with high variance scores[0m [32m[OK][0m
+[36m| | +--[0m [34mIntermediateCompetitor is instance of Competitor[0m [32m[OK][0m
+[36m| | +--[0m [34mFour-argument constructor sets level to Intermediate with scores[0m [32m[OK][0m
+[36m| | +--[0m [34mThree-argument constructor sets level to Intermediate[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with varied scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for scores with 2 or fewer elements[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore excludes highest and lowest scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with 3 scores excludes min and max[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains 'Intermediate' level[0m [32m[OK][0m
+[36m| | '--[0m [34mgetFullDetails contains competitor info[0m [32m[OK][0m
+[36m| +--[0m [36mQuestion Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34msetQuestionText updates question text[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer trims whitespace[0m [32m[OK][0m
+[36m| | +--[0m [34mgetId returns correct ID[0m [32m[OK][0m
+[36m| | +--[0m [34msetId updates the ID[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOptionA returns correct option[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOptionB returns correct option[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOptionC returns correct option[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOptionD returns correct option[0m [32m[OK][0m
+[36m| | +--[0m [34mgetDifficulty returns correct difficulty[0m [32m[OK][0m
+[36m| | +--[0m [34msetCorrectAnswer updates correct answer[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer is case-insensitive[0m [32m[OK][0m
+[36m| | +--[0m [34msetDifficulty updates difficulty[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer returns true for correct answer[0m [32m[OK][0m
+[36m| | +--[0m [34msetOptionA updates option A[0m [32m[OK][0m
+[36m| | +--[0m [34msetOptionB updates option B[0m [32m[OK][0m
+[36m| | +--[0m [34msetOptionC updates option C[0m [32m[OK][0m
+[36m| | +--[0m [34msetOptionD updates option D[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCorrectAnswer returns correct answer[0m [32m[OK][0m
+[36m| | +--[0m [34mgetQuestionText returns correct question text[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer returns false for empty string[0m [32m[OK][0m
+[36m| | +--[0m [34mcheckAnswer returns false for wrong answer[0m [32m[OK][0m
+[36m| | '--[0m [34mConstructor initializes all fields correctly[0m [32m[OK][0m
+[36m| +--[0m [36mCompetitor Class Tests[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore with perfect scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetLevel returns correct level[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for all-zero scores[0m [32m[OK][0m
+[36m| | +--[0m [34msetCompetitorID updates ID[0m [32m[OK][0m
+[36m| | +--[0m [34mgetShortDetails with zero scores[0m [32m[OK][0m
+[36m| | +--[0m [34mFour-argument constructor initializes fields and empty scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains level[0m [32m[OK][0m
+[36m| | +--[0m [34msetCountry updates country[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains competitor number[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for null scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains country[0m [32m[OK][0m
+[36m| | +--[0m [34mgetShortDetails returns correct format[0m [32m[OK][0m
+[36m| | +--[0m [34mFive-argument constructor initializes fields with provided scores[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore calculates average correctly[0m [32m[OK][0m
+[36m| | +--[0m [34mgetOverallScore returns 0 for empty scores array[0m [32m[OK][0m
+[36m| | +--[0m [34msetCompetitorName updates name[0m [32m[OK][0m
+[36m| | +--[0m [34msetScores updates scores array[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCountry returns correct country[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains overall score[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCompetitorID returns correct ID[0m [32m[OK][0m
+[36m| | +--[0m [34mgetFullDetails contains full name[0m [32m[OK][0m
+[36m| | +--[0m [34mgetCompetitorName returns Name object[0m [32m[OK][0m
+[36m| | '--[0m [34msetLevel updates level[0m [32m[OK][0m
+[36m| '--[0m [36mName Class Tests[0m [32m[OK][0m
+[36m|   +--[0m [34mTwo-argument constructor sets first and last name[0m [32m[OK][0m
+[36m|   +--[0m [34mSingle-argument constructor with extra spaces[0m [32m[OK][0m
+[36m|   +--[0m [34mSingle-argument constructor with multiple name parts[0m [32m[OK][0m
+[36m|   +--[0m [34mSingle-argument constructor with only first name[0m [32m[OK][0m
+[36m|   +--[0m [34mgetInitials with null first name[0m [32m[OK][0m
+[36m|   +--[0m [34msetFirstName updates first name[0m [32m[OK][0m
+[36m|   +--[0m [34mgetFullName returns first and last name concatenated[0m [32m[OK][0m
+[36m|   +--[0m [34mtoString returns full name[0m [32m[OK][0m
+[36m|   +--[0m [34mgetInitials with lowercase names[0m [32m[OK][0m
+[36m|   +--[0m [34mgetInitials with null last name[0m [32m[OK][0m
+[36m|   +--[0m [34msetLastName updates last name[0m [32m[OK][0m
+[36m|   +--[0m [34mgetInitials with only first name[0m [32m[OK][0m
+[36m|   +--[0m [34mgetFullName with empty last name[0m [32m[OK][0m
+[36m|   +--[0m [34mSingle-argument constructor parses full name[0m [32m[OK][0m
+[36m|   '--[0m [34mgetInitials returns uppercase initials[0m [32m[OK][0m
+[36m+--[0m [36mJUnit Vintage[0m [32m[OK][0m
+[36m'--[0m [36mJUnit Platform Suite[0m [32m[OK][0m
+
+Test run finished after 209 ms
+[        11 containers found      ]
+[         0 containers skipped    ]
+[        11 containers started    ]
+[         0 containers aborted    ]
+[        11 containers successful ]
+[         0 containers failed     ]
+[       155 tests found           ]
+[         0 tests skipped         ]
+[       155 tests started         ]
+[         0 tests aborted         ]
+[       155 tests successful      ]
+[         0 tests failed          ]
+
